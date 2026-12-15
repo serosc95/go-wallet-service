@@ -75,8 +75,7 @@ frontend/
     ├── main.jsx        # Montaje de React
     ├── App.jsx         # Pantalla única: formularios, fetch y feedback
     ├── App.css         # Estilos de layout, paneles, formularios y alertas
-    ├── index.css       # Tokens globales y fondo
-    └── assets/         # Recursos estáticos residuales del scaffold
+    └── index.css       # Tokens globales y fondo
 ```
 
 La documentación del monorepo completo (API Go, pruebas y arranque conjunto) está en el `README.md` de la raíz del repositorio.
