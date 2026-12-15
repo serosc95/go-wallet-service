@@ -9,6 +9,7 @@ Go 1.22 o superior.
 ## Cómo ejecutar
 
 ```bash
+cd backend
 go run .          # escucha en http://localhost:8080
 ```
 
@@ -17,6 +18,7 @@ Endpoints: `POST /accounts`, `GET /accounts/{id}` y `POST /transfers`. Los monto
 ## Cómo correr las pruebas
 
 ```bash
+cd backend
 go test -race ./...
 ```
 
