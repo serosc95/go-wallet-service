@@ -31,6 +31,11 @@ go.work.sum
 # env file
 .env
 
+# Frontend
+frontend/node_modules
+frontend/dist
+
 # Editor/IDE
 # .idea/
 # .vscode/
+
